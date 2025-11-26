@@ -1,16 +1,19 @@
-## Hi there 👋
+⭐ About Me:
 
-<!--
-**KishoreKannan304/KishoreKannan304** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering student with a strong passion for technology and innovation.
 
-Here are some ideas to get you started:
+💻 Software developer skilled in Python, Java, C, and C++.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 Interested in data analysis and Web development, building smart, efficient solutions.
+
+🧠 Strong in problem-solving, algorithms, and analytical thinking.
+
+⚡ Quick learner who adapts fast to new tools and technologies.
+
+🤝 Collaborative mindset with a drive to create clean, impactful projects.
+
+🚀 Motivated to grow into a highly skilled and professional software engineer.
+
+📩 Gmail:kingkishore304@gmail.com
+
+🌐 LinkedIn: https://www.linkedin.com/in/kishore-kannan-13337629a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
